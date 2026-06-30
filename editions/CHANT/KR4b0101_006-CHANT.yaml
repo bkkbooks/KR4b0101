@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4b0101/chant/v1/juan/6
+seq: 6
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 附錄幽思篇幽思篇林無靜樹川無停流世說新語文學篇類聚五十六詩詩北阜烈烈巨海混混壘壘三墳惟母與昆世說新語文學篇詩翩翩尋靈娥眇然上奔月書鈔百五十得意在蘭蓀忘懷寄蕭艾御覽九百九十七
+  hash: sha256:49ceaa60500e734376a0595f37b0a767f248350c654e2790566d92b08bb24a28
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4b0101_CHANT_006-1a.1-h}
+metadata:
+  title: 郭弘農集五卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0101.xml
+hash: sha256:ef40a84c82e3296a45bb16badace2b995ea818563c915b217f31cabb433bd4a7
